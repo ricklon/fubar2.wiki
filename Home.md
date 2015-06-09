@@ -4,10 +4,10 @@
 This repository will include:
 * Fubar2 Frame documentation and design
 * Alternators as motors
-** Fubarino Mini as motor controller
-** Sensor installation
-** Test configuration
-** Motor installation
+*  Fubarino Mini as motor controller
+*  Sensor installation
+*  Test configuration
+*  Motor installation
 
 
 
